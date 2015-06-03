@@ -3,13 +3,8 @@ Para importar un árbol de taxons, se puede usar lo siguiente:
 
 Excel:
 
-Medicina > Alergia e inmunología
-Medicina > Anatomía Clínica
-Medicina > Geriatría
-Veterinaria > Veterinaria General
-Odontología > Endodoncia
-Hombre > Vestuario > Chaquetas > Parkas
-Hombre > Calzado > Zapatos
-Hombre > Calzado > Zapatillas
-Hombre > Vestuario > Chaquetas > Softshell
-Hombre > Accesorios
+    Hombre > Vestuario > Chaquetas > Parkas
+    Hombre > Calzado > Zapatos
+    Hombre > Calzado > Zapatillas
+    Hombre > Vestuario > Chaquetas > Softshell
+    Hombre > Accesorios
